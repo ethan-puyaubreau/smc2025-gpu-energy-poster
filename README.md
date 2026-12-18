@@ -25,7 +25,7 @@ The poster characterizes the resolution limits of that approach. NVML exposes in
 only every 100 ms, and the value reported covers just the last 25 ms of each interval, so the
 sub-10 ms kernels typical of HPC codes cannot be profiled individually. Larger user-defined regions,
 however, remain reliably measurable. A power heatmap across compute- and memory-bound workloads on
-an NVIDIA H100 NVL shows that steady-state power depends strongly on workload type, and an ArborX
+an NVIDIA H100 PCIe shows that steady-state power depends strongly on workload type, and an ArborX
 DBSCAN case study compares two implementations, `fdbscan` and `fdbscan-dense`, which have the same runtime
 and return the same result but consume 925.1 J and 784.8 J respectively.
 
@@ -58,7 +58,7 @@ poster itself is left as presented. Details in
 ## Data and reproduction
 
 `data/fdbscan/` and `data/fdbscan-dense/` hold the 64 runs of each ArborX DBSCAN implementation
-on one NVIDIA H100 NVL, three CSV files per run:
+on one NVIDIA H100 PCIe, three CSV files per run:
 
 | File | Columns |
 | --- | --- |
